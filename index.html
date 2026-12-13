@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>柳州华盛天泽贸易有限公司年货总汇 · 2027商品报价册</title>
+<meta name="description" content="柳州华盛天泽贸易有限公司2027年货总汇，63款年货礼盒商品报价，梁经理 15877236606">
+<!-- 微信/社交分享预览 -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="柳州华盛天泽贸易有限公司 · 2027年货总汇报价册">
+<meta property="og:description" content="63款年货礼盒报价 · 梁经理 15877236606">
+<meta property="og:image" content="https://huasheng-nianhuo-2027.pages.dev/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* ============ 设计令牌 Design Tokens ============ */
+:root{
+  --brand-red:#c8102e;
+  --brand-red-soft:#fff0f2;
+  --gold:#e8c46a;
+  --gold-soft:#faf5e6;
+  --ink:#1f2329;
+  --ink-2:#5b616e;
+  --ink-3:#9aa0ab;
+  --line:#eceef1;
+  --bg:#f4f5f7;
+  --card:#ffffff;
+  --price:#e60012;
+  --radius:14px;
+  --shadow-sm:0 1px 3px rgba(20,20,40,.05);
+  --font:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  /* 背景板预留位：把 --banner-image 换成 url("图片路径") 即可替换整块横幅背景 */
+  --banner-image:none;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{
+  font-family:var(--font);background:#e9ebee;color:var(--ink);line-height:1.5;
+  display:flex;justify-content:center;-webkit-font-smoothing:antialiased;
+}
+.phone{
+  width:100%;max-width:430px;height:100vh;height:100dvh;background:var(--bg);
+  position:relative;display:flex;flex-direction:column;overflow:hidden;
+  box-shadow:0 0 60px rgba(0,0,0,.15);
+}
+@media(min-width:520px){
+  body{padding:24px 0;background:linear-gradient(160deg,#f0f2f5,#dfe3e9)}
+  .phone{height:calc(100vh - 48px);height:calc(100dvh - 48px);border-radius:28px}
+}
+
+/* ============ 顶部标题栏（背景板预留 + 居中标题） ============ */
+.banner{
+  flex:0 0 auto;height:158px;position:relative;overflow:hidden;color:#fff;
+  background-image:
+    var(--banner-image),
+    radial-gradient(circle at 85% 18%,rgba(255,220,120,.32),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 48%),
+    linear-gradient(120deg,#b30d24 0%,#d2162f 45%,#a30d24 100%);
+  background-size:cover;background-position:center;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+}
+/* 金色同心圆装饰（延续上一版设计） */
+.banner::before{
+  content:"";position:absolute;right:-34px;bottom:-52px;width:184px;height:184px;
+  border:2px solid rgba(255,215,120,.20);border-radius:50%;
+  box-shadow:0 0 0 22px rgba(255,215,120,.07),0 0 0 44px rgba(255,215,120,.045);
+}
+.banner::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30px;background:linear-gradient(0deg,rgba(0,0,0,.14),transparent)}
+.banner-inner{position:relative;z-index:2;padding:14px 20px;width:100%}
+.banner h1{font-size:25px;font-weight:800;line-height:1.32;letter-spacing:.5px;text-shadow:0 2px 10px rgba(0,0,0,.28)}
+.banner .en{margin-top:7px;font-size:9px;font-weight:600;letter-spacing:1.2px;color:#ffe6a8;opacity:.92;text-transform:uppercase}
+.banner .contact{
+  margin-top:11px;display:inline-flex;align-items:center;gap:12px;font-size:12px;color:rgba(255,255,255,.95);
+  background:rgba(0,0,0,.16);padding:6px 16px;border-radius:20px;
+}
+.banner .contact .sep{width:1px;height:12px;background:rgba(255,255,255,.4)}
+.banner .contact .ph-tel{opacity:.75;border-bottom:1px dashed rgba(255,255,255,.6);padding-bottom:1px}
+
+/* ============ 主体：左分类 + 右商品 ============ */
+.layout{flex:1 1 auto;display:flex;min-height:0}
+.sidebar{
+  flex:0 0 84px;width:84px;background:#fbfbfc;border-right:1px solid var(--line);
+  overflow-y:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+.sidebar::-webkit-scrollbar{display:none}
+.side-item{
+  position:relative;padding:12px 4px;cursor:pointer;text-align:center;
+  color:var(--ink-2);font-size:12.5px;line-height:1.35;transition:background .2s,color .2s;
+}
+.side-logo{
+  width:40px;height:40px;margin:0 auto 5px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+  background:#fff;border:1px solid var(--line);padding:3px;
+}
+.side-logo img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+.side-item .side-name{font-weight:600;word-break:break-all}
+.side-item .side-count{display:block;font-size:10px;color:var(--ink-3);margin-top:3px}
+.side-item.active{background:var(--card);color:var(--brand-red);font-weight:700}
+.side-item.active::before{content:"";position:absolute;left:0;top:22%;height:56%;width:3px;background:var(--brand-red);border-radius:0 3px 3px 0}
+.side-item.active .side-count{color:var(--brand-red)}
+.side-item.active .side-logo{border-color:var(--brand-red);box-shadow:0 0 0 2px rgba(200,16,46,.12)}
+
+.content{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;background:var(--bg)}
+.toolbar{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:11px 12px;background:var(--card);border-bottom:1px solid var(--line)}
+.search{flex:1;display:flex;align-items:center;gap:7px;background:var(--bg);border-radius:20px;padding:8px 13px}
+.search svg{flex:0 0 auto;color:var(--ink-3)}
+.search input{border:0;background:transparent;outline:none;width:100%;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:var(--ink-3)}
+.cat-title{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 14px 6px}
+.cat-title h2{font-size:15px;font-weight:700;display:flex;align-items:center;gap:7px}
+.cat-title h2::before{content:"";width:4px;height:15px;border-radius:2px;background:var(--brand-red)}
+.cat-title .hint{font-size:11px;color:var(--ink-3)}
+.grid{
+  flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  padding:6px 12px 24px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;
+  align-content:start;grid-auto-rows:max-content;
+}
+.card{align-self:start;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;cursor:pointer;transition:transform .18s,box-shadow .18s}
+.card:active{transform:scale(.97)}
+.card .pic{position:relative;width:100%;aspect-ratio:1/1;background:#fafafa;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.card:active .pic img{transform:scale(1.04)}
+.card .pic .ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff}
+.card .pic .ph .ph-txt{font-size:13px;font-weight:700;letter-spacing:1px;opacity:.95}
+.card .info{padding:10px 11px 12px}
+.card .name{font-size:12.5px;font-weight:600;line-height:1.4;color:var(--ink);height:35px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.card .spec{font-size:10.5px;color:var(--ink-3);margin-top:4px;height:15px;overflow:hidden}
+.card .price-row{display:flex;align-items:baseline;justify-content:space-between;margin-top:7px}
+.card .price{color:var(--price);font-weight:800;font-size:18px;letter-spacing:-.5px}
+.card .price small{font-size:11px;font-weight:600;margin-right:1px}
+.card .unit{font-size:10px;color:var(--ink-3)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:60px 20px;font-size:13px}
+.empty .em-ico{font-size:40px;display:block;margin-bottom:10px;opacity:.5}
+
+/* ============ 详情页（长图滚动） ============ */
+.detail{
+  position:absolute;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;
+  transform:translateX(100%);visibility:hidden;transition:transform .3s cubic-bezier(.4,0,.2,1),visibility .3s;
+}
+.detail.open{transform:translateX(0);visibility:visible}
+.detail-nav{flex:0 0 auto;height:54px;background:var(--card);display:flex;align-items:center;justify-content:center;position:relative;border-bottom:1px solid var(--line);z-index:2}
+.detail-nav .back{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.detail-nav .back:active{background:#e6e8ec}
+.detail-nav h3{font-size:15px;font-weight:700}
+.detail-scroll{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.detail-hero{width:100%;aspect-ratio:1/1;background:#fff;display:flex;align-items:center;justify-content:center;position:relative}
+.detail-hero img{width:100%;height:100%;object-fit:contain}
+.detail-hero .ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff}
+.detail-hero .ph .ph-txt{font-size:20px;font-weight:800;letter-spacing:2px}
+.hero-index{position:absolute;bottom:12px;right:14px;font-size:11px;background:rgba(0,0,0,.45);color:#fff;padding:4px 9px;border-radius:12px}
+.price-bar{
+  background:linear-gradient(100deg,#e60012,#c8102e);color:#fff;padding:18px;
+  display:flex;align-items:flex-end;justify-content:space-between;position:relative;overflow:hidden;
+}
+.price-bar::after{content:"¥";position:absolute;right:8px;top:-24px;font-size:120px;color:rgba(255,255,255,.07);font-weight:800}
+.price-bar .pb-left{position:relative;z-index:1}
+.price-bar .pb-label{font-size:11px;color:rgba(255,255,255,.85);letter-spacing:1px}
+.price-bar .pb-price{font-size:38px;font-weight:800;line-height:1.1;letter-spacing:-1px;margin-top:2px}
+.price-bar .pb-price small{font-size:17px;font-weight:600}
+.price-bar .pb-unit{font-size:12px;color:rgba(255,255,255,.9);padding-bottom:6px}
+.d-title{padding:16px;background:var(--card)}
+.d-title h2{font-size:17px;font-weight:800;line-height:1.45}
+.d-title .brand-chip{display:inline-flex;align-items:center;gap:5px;margin-bottom:9px;font-size:11px;font-weight:700;color:var(--brand-red);background:var(--brand-red-soft);padding:4px 9px;border-radius:6px}
+.d-title .subtitle{font-size:12px;color:var(--ink-2);margin-top:7px}
+.spec-card{margin:10px 12px;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.spec-card .sc-head{padding:13px 15px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--line)}
+.spec-card .sc-head::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--gold)}
+.spec-row{display:flex;align-items:center;justify-content:space-between;padding:13px 15px;font-size:13px;border-bottom:1px solid var(--line)}
+.spec-row:last-child{border-bottom:0}
+.spec-row .k{color:var(--ink-2);display:flex;align-items:center;gap:7px}
+.spec-row .k svg{color:var(--ink-3)}
+.spec-row .v{font-weight:600;color:var(--ink);text-align:right}
+.spec-row.hl .v{color:var(--price);font-size:16px;font-weight:800}
+.tips{margin:10px 12px;background:var(--gold-soft);border:1px solid #f0e4bb;border-radius:var(--radius);padding:13px 15px}
+.tips .tips-h{font-size:12px;font-weight:700;color:#8a6d1f;display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.tips p{font-size:11.5px;color:#8a7b52;line-height:1.7}
+.related{margin:14px 12px 0}
+.related .rel-h{font-size:14px;font-weight:700;margin-bottom:11px;display:flex;align-items:center;gap:7px}
+.related .rel-h::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--brand-red)}
+.rel-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.rel-card{background:var(--card);border-radius:10px;overflow:hidden;cursor:pointer;box-shadow:var(--shadow-sm)}
+.rel-card:active{transform:scale(.97)}
+.rel-card .rp{width:100%;aspect-ratio:1/1;background:#fafafa;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.rel-card .rp img{width:100%;height:100%;object-fit:cover}
+.rel-card .rp .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;font-weight:700}
+.rel-card .ri{padding:8px 9px}
+.rel-card .rn{font-size:11px;font-weight:600;height:30px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.rel-card .rpr{color:var(--price);font-weight:800;font-size:14px;margin-top:4px}
+.detail-bottom-space{height:24px}
+.detail-foot{
+  flex:0 0 auto;background:var(--card);border-top:1px solid var(--line);
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  display:flex;align-items:center;gap:12px;box-shadow:0 -4px 16px rgba(0,0,0,.05);
+}
+.detail-foot .fp{display:flex;flex-direction:column}
+.detail-foot .fp .lbl{font-size:10px;color:var(--ink-3)}
+.detail-foot .fp .val{font-size:20px;font-weight:800;color:var(--price)}
+.detail-foot .fp .val small{font-size:12px}
+.detail-foot .fbtn{flex:1;text-align:center;background:linear-gradient(100deg,#e60012,#c8102e);color:#fff;font-size:14px;font-weight:700;padding:12px;border-radius:24px}
+.detail-foot .fbtn:active{opacity:.9}
+</style>
+</head>
+<body>
+<div class="phone">
+
+  <!-- 顶部标题栏（背景板预留位 + 居中） -->
+  <header class="banner">
+    <div class="banner-inner">
+      <h1>柳州华盛天泽贸易有限公司<br>年货总汇</h1>
+      <div class="contact">
+        <span>联系人：梁经理</span>
+        <span class="sep"></span>
+        <span>联系电话：15877236606</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="content">
+      <div class="toolbar">
+        <label class="search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+          <input type="text" id="searchInput" placeholder="搜索商品名称…">
+        </label>
+      </div>
+      <div class="cat-title">
+        <h2 id="catName">全部商品</h2>
+        <span class="hint">点击查看价格 ↓</span>
+      </div>
+      <div class="grid" id="grid"></div>
+    </main>
+  </div>
+
+  <!-- 详情页 -->
+  <div class="detail" id="detail">
+    <div class="detail-nav">
+      <div class="back" id="backBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f2329" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      </div>
+      <h3>商品详情</h3>
+    </div>
+    <div class="detail-scroll" id="detailScroll"></div>
+    <div class="detail-foot">
+      <div class="fp"><span class="lbl">报价</span><span class="val" id="footPrice"><small>¥</small>0</span></div>
+      <div class="fbtn" id="footBtn">返回商品目录</div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+/* ============ 品牌 ============ */
+const BRANDS = [
+  {id:'all',name:'全部'},{id:'sqs',name:'三只松鼠',logo:'logos/sqs.jpg'},
+  {id:'bcw',name:'百草味'},{id:'jw',name:'嘉威',logo:'logos/jw.jpg'},
+  {id:'dx',name:'德翔',logo:'logos/dx.jpg'},{id:'drh',name:'大嵘华',logo:'logos/drh.jpg'},
+  {id:'shfd',name:'上海富德',logo:'logos/shfd.jpg'},{id:'wzyyj',name:'梧州鸳鸯江'},{id:'yf',name:'雅发'},
+  {id:'hb',name:'华班',logo:'logos/hb.jpg'},{id:'jsl',name:'嘉士利',logo:'logos/jsl.jpg'}
+];
+const brandMap = Object.fromEntries(BRANDS.map(b=>[b.id,b]));
+
+/* 图片映射：按表格行号 */
+const PNG_ROWS = new Set([3,4,5,6,8,9,10,12,13,14,15,16,17,21,23,28,39,50,62,63]);
+const NO_IMG   = new Set([7,11,54]);
+function imgOf(row){
+  if(NO_IMG.has(row)) return null;
+  return `assets2/p${String(row).padStart(2,'0')}.${PNG_ROWS.has(row)?'png':'jpeg'}`;
+}
+
+/* 行号 | 品牌 | 品名 | 箱规格 | 单位 | 产地 | 售价 | 保质期 | 条码 */
+const RAW = [
+[3,'sqs','三只松鼠-聚福礼/1239g','1239g*8','盒','安徽芜湖',39.9,'8个月','6942209692942'],
+[4,'sqs','三只松鼠-锦绣礼/1520g','1520g*5','盒','安徽芜湖',69.8,'8个月','6937506859846'],
+[5,'sqs','三只松鼠-芳华礼/1893g','1893g*6','盒','安徽芜湖',118,'8个月','6937506859853'],
+[6,'sqs','三只松鼠-祥瑞礼/1894g','1118g*5','盒','安徽芜湖',59.8,'8个月','6942209648536'],
+[7,'sqs','三只松鼠-琉光礼/1894g','1485g*5','盒','安徽芜湖',69.8,'8个月','6937506857514'],
+[8,'sqs','三只松鼠-琉光红/1690g','1690g*4','盒','安徽芜湖',98,'8个月','6937506857538'],
+[9,'sqs','三只松鼠-瑞紫款/2025g','2025g*3','盒','安徽芜湖',138,'8个月','6942209606253'],
+[10,'sqs','三只松鼠-兴意礼/1370g','1370g*5','盒','安徽芜湖',118,'8个月','6942209642381'],
+[11,'sqs','三只松鼠-福意礼/1510g','1510g*5','盒','安徽芜湖',119,'8个月','6942209667414'],
+[12,'sqs','三只松鼠-甄果/1450g','1450g*5','盒','安徽芜湖',119,'8个月','6937506895011'],
+[13,'sqs','三只松鼠坚果桶-瑞气生财','2615g*4','盒','安徽芜湖',158,'8个月','6937506853356'],
+[14,'bcw','百草味欢喜礼1050g','1050g*4','盒','浙江杭州',49.8,'8个月','6941410753763'],
+[15,'bcw','百草味鸿运礼1572g','1553g*4','盒','浙江杭州',69.8,'8个月','6941410753770'],
+[16,'bcw','百草味富贵礼1713g','1713g*4','盒','浙江杭州',89,'8个月','6941410753800'],
+[17,'bcw','百草味团圆礼1953g','1953g*4','盒','浙江杭州',109,'8个月','6941410753831'],
+[18,'jw','嘉威黄油鸡蛋卷208g','208g*12','盒','广东中山',13.8,'10个月','6978726382516'],
+[19,'jw','嘉威福运来礼盒','1000g*8','盒','广东中山',29.8,'10个月','6978726382387'],
+[20,'jw','嘉威丁财福来礼盒','1000g*8','盒','广东中山',29.8,'10个月','6978726382370'],
+[21,'jw','嘉威朗丹麦风味三合一礼盒（红金）725g','725g','盒','广东中山',69.8,'10个月','6978726381243'],
+[22,'jw','嘉威丹五福临门三合一礼盒','725g','盒','广东中山',69.8,'10个月','6978726381786'],
+[23,'dx','德翔恭贺新春1039g','1039g×8','盒','湖北荆州',45,'8个月','6938836060957'],
+[24,'dx','德翔坚果桃酥1039g','1039g×8','盒','湖北荆州',58,'8个月','6938836063446'],
+[25,'dx','德翔坚果优选1.18g','1180g×8','盒','湖北荆州',118,'8个月','6938836061763'],
+[26,'dx','德翔坚果盛品1155g','1155g×8','盒','湖北荆州',118,'8个月','6938836063255'],
+[27,'dx','德翔丹麦风味曲奇1018g（蓝）','1018g*8','盒','湖北荆州',59,'8个月','6938836053331'],
+[28,'dx','德翔坚果盛礼1025g（礼罐）','1025g×8','盒','湖北荆州',79,'8个月','6938836061206'],
+[29,'dx','德翔果酥臻品1200（礼罐）','1200g×8','盒','湖北荆州',79.8,'8个月','6938836063279'],
+[30,'dx','德翔欧式曲奇1180g（礼罐）','1180g×8','盒','湖北荆州',79,'8个月','6938836062586'],
+[31,'dx','德翔松果曲奇1239g','1239g×8','盒','湖北荆州',99,'8个月','6938836063095'],
+[32,'dx','德翔坚果桃酥1239g','1239g×8','盒','湖北荆州',99,'8个月','6938836063118'],
+[33,'dx','德翔坚果盛宴1125g','1125g×8','盒','湖北荆州',78,'8个月','6938836062722'],
+[34,'dx','德翔坚果曲奇1125g','1125g×8','盒','湖北荆州',78,'8个月','6938836062715'],
+[35,'dx','德翔果然有礼1158g','1158g×8','盒','湖北荆州',79.8,'8个月','6938836063569'],
+[36,'dx','德翔缤纷坚果1158g','1158g×8','盒','湖北荆州',79.8,'8个月','6938836063552'],
+[37,'dx','德翔坚果集汇1.38kg（红色）','1138g×8','盒','湖北荆州',79.8,'8个月','6938836064627'],
+[38,'dx','德翔坚果盛宴1.38kg（棕色）','1138g×8','盒','湖北荆州',79.8,'8个月','6938836065075'],
+[39,'dx','德翔曲奇+坚果桃酥1035g','1035g×8','盒','湖北荆州',78,'8个月','6938836064580'],
+[40,'dx','德翔黄油曲奇1.017kg','1017g×8','盒','湖北荆州',59.8,'8个月','6938836063132'],
+[41,'dx','德翔欧式风味曲奇1.15kg','1150g×8','盒','湖北荆州',59.8,'8个月','6938836063200'],
+[42,'dx','德翔缤纷坚果1.06kg','1060g×8','盒','湖北荆州',59.8,'8个月','6938836063200'],
+[43,'dx','德翔坚果桃酥1038g','1038g×8','盒','湖北荆州',68,'8个月','6938836064306'],
+[44,'drh','大嵘华皇家欧式曲奇饼干1300g','1300g*8','盒','广东广州',45,'9个月','6925409391556'],
+[45,'drh','大嵘华丹麦牛油曲奇饼干1000g（红色）','1000g*8','盒','广东广州',49.8,'9个月','6925409390917'],
+[46,'drh','大嵘华丹麦牛油曲奇饼干1000g（红色）','1000g*8','盒','广东广州',49.8,'9个月','6925409390917'],
+[47,'drh','大嵘华丹麦牛油曲奇饼干858g（红色）','858g*8','盒','广东广州',59.8,'9个月','6925409390924'],
+[48,'drh','大嵘华金沙蛋黄酥礼盒800g','800g*8','盒','广东广州',49.8,'9个月','6925409391853'],
+[49,'drh','大嵘华广州手信什锦礼盒800g','800g*8','盒','广东广州',49.8,'9个月','6925409391846'],
+[50,'shfd','上海富德幸福蛋卷曲奇 1500g','1500g*8','盒','浙江杭州',59.8,'10个月','6925680893251'],
+[51,'shfd','上海富德蛋卷868g','868g*6','盒','浙江杭州',59.8,'10个月','6925680892933'],
+[52,'wzyyj','梧州鸳鸯江锦鲤年糕418g','418g','块','广西梧州',15.8,'3个月','6921622285436'],
+[53,'wzyyj','梧州鸳鸯江传统年糕700g','700g','块','广西梧州',15.8,'3个月','6921622285498'],
+[54,'wzyyj','梧州鸳鸯江金元宝年糕680g','680g','块','广西梧州',15.8,'3个月','6921622282343'],
+[55,'wzyyj','梧州鸳鸯江财神到年糕500g','500g','块','广西梧州',15.8,'3个月','6921622285481'],
+[56,'wzyyj','梧州鸳鸯江好运来年糕328g','328g','块','广西梧州',9.9,'3个月','6921622288215'],
+[57,'yf','雅发好运来大礼包1108g','1108g*10','袋','广西柳州',45,'90天','6923980097102'],
+[58,'yf','雅发芋蓉麻通250g','250g*20','袋','广西柳州',15.8,'180天','6923980091278'],
+[59,'yf','雅发芋蓉麻通300g','300g*18','袋','广西柳州',18.8,'90天','6923980099915'],
+[60,'yf','雅发糯米兰花银250g','250g*30','袋','广西柳州',12.8,'90天','6923980090882'],
+[61,'yf','雅发小麻通250g','250g*30','袋','广西柳州',12.8,'180天','6923980097089'],
+[62,'hb','华班欧式丹麦曲奇(红色)','916g*8','盒','广东广州',68,'12个月','6973960651602'],
+[63,'hb','华班福旺到家','1020g*6','盒','广东广州',78,'8个月','6973960651688'],
+[64,'jsl','嘉士利坚果黄油曲奇礼盒','1.022kg*4','盒','广东江门',68,'10个月','6901180169621'],
+[65,'jsl','嘉士利坚果黄油曲奇礼盒','1.4kg*4','盒','广东江门',78,'10个月','6901180169720']
+];
+const P = RAW.map(r=>({row:r[0],b:r[1],n:r[2],s:r[3],u:r[4],o:r[5],p:r[6],sh:r[7],bc:r[8],img:imgOf(r[0])}));
+
+const priceStr = p => Number.isInteger(p)?p+'.00':p.toFixed(2);
+const money = p => '<small>¥</small>'+priceStr(p);
+const brandColor = {sqs:'#e8590c',bcw:'#d6336c',jw:'#f08c00',dx:'#c92a2a',drh:'#7048e8',shfd:'#1098ad',wzyyj:'#0ca678',yf:'#2f9e44',hb:'#1c7ed6',jsl:'#e67700'};
+function phHTML(item,cls){
+  const c=brandColor[item.b]||'#c8102e';
+  return `<div class="${cls}" style="background:linear-gradient(135deg,${c},${c}bb)"><span class="ph-txt">${brandMap[item.b].name}</span></div>`;
+}
+function picHTML(item,cls){
+  return item.img?`<div class="${cls}"><img src="${item.img}" alt="${item.n}" loading="lazy" onerror="this.parentNode.innerHTML='<div class=&quot;ph&quot; style=&quot;background:linear-gradient(135deg,#c8102e,#9e0b24)&quot;><span class=&quot;ph-txt&quot;>${brandMap[item.b].name}</span></div>'"></div>`:phHTML(item,cls);
+}
+
+/* 左侧分类 */
+let activeBrand='all';
+function renderSidebar(){
+  const sb=document.getElementById('sidebar');
+  sb.innerHTML=BRANDS.map(b=>{
+    const cnt=b.id==='all'?P.length:P.filter(x=>x.b===b.id).length;
+    const logo=b.logo?`<span class="side-logo"><img src="${b.logo}" alt="${b.name}" onerror="this.parentNode.style.display='none'"></span>`:'';
+    return `<div class="side-item ${b.id===activeBrand?'active':''}" data-id="${b.id}">${logo}<span class="side-name">${b.name}</span><span class="side-count">${cnt}款</span></div>`;
+  }).join('');
+  sb.querySelectorAll('.side-item').forEach(el=>{
+    el.onclick=()=>{activeBrand=el.dataset.id;renderSidebar();renderGrid();document.getElementById('grid').scrollTop=0;};
+  });
+}
+
+/* 商品网格 */
+function renderGrid(){
+  const kw=document.getElementById('searchInput').value.trim();
+  const list=P.map((x,i)=>({...x,_i:i})).filter(x=>(activeBrand==='all'||x.b===activeBrand)&&(!kw||x.n.toLowerCase().includes(kw.toLowerCase())));
+  document.getElementById('catName').textContent=(activeBrand==='all'?'全部商品':brandMap[activeBrand].name)+(kw?' · 搜索':'');
+  const grid=document.getElementById('grid');
+  if(!list.length){grid.innerHTML='<div class="empty"><span class="em-ico">🔍</span>没有找到相关商品</div>';return;}
+  grid.innerHTML=list.map(x=>`
+    <div class="card" data-i="${x._i}">
+      ${picHTML(x,'pic')}
+      <div class="info">
+        <div class="name">${x.n}</div>
+        <div class="spec">${x.s} · ${x.o}</div>
+        <div class="price-row"><span class="price">${money(x.p)}</span><span class="unit">/ ${x.u}</span></div>
+      </div>
+    </div>`).join('');
+  grid.querySelectorAll('.card').forEach(el=>{el.onclick=()=>openDetail(Number(el.dataset.i));});
+}
+
+/* 详情页 */
+const detail=document.getElementById('detail');
+const detailScroll=document.getElementById('detailScroll');
+const ICON={
+  price:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>',
+  box:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/></svg>',
+  unit:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10"/></svg>',
+  pin:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+  time:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>',
+  code:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 8h8v8H8z"/></svg>'
+};
+function specRow(icon,k,v,hl){return `<div class="spec-row ${hl?'hl':''}"><span class="k">${icon}${k}</span><span class="v">${v}</span></div>`;}
+function openDetail(i){
+  const x=P[i];
+  const hero=x.img?`<img src="${x.img}" alt="${x.n}">`:phHTML(x,'ph');
+  const related=P.map((y,j)=>({...y,_j:j})).filter(y=>y.b===x.b&&y._j!==i).slice(0,4);
+  const relHTML=related.map(y=>`
+    <div class="rel-card" data-j="${y._j}">
+      ${y.img?`<div class="rp"><img src="${y.img}" alt="${y.n}" loading="lazy"></div>`:`<div class="rp">${phHTML(y,'ph')}</div>`}
+      <div class="ri"><div class="rn">${y.n}</div><div class="rpr">${money(y.p)}</div></div>
+    </div>`).join('');
+  detailScroll.innerHTML=`
+    <div class="detail-hero">${hero}<span class="hero-index">商品实拍图</span></div>
+    <div class="price-bar">
+      <div class="pb-left"><div class="pb-label">新春报价 / 每${x.u}</div><div class="pb-price">${money(x.p)}</div></div>
+      <div class="pb-unit">含税参考价</div>
+    </div>
+    <div class="d-title">
+      <span class="brand-chip">${brandMap[x.b].name}</span>
+      <h2>${x.n}</h2>
+      <div class="subtitle">${x.s} · 产地 ${x.o}</div>
+    </div>
+    <div class="spec-card">
+      <div class="sc-head">商品价格表</div>
+      ${specRow(ICON.price,'零售单价',money(x.p)+' / '+x.u,true)}
+      ${specRow(ICON.box,'箱规格',x.s)}
+      ${specRow(ICON.unit,'销售单位',x.u)}
+      ${specRow(ICON.pin,'产地',x.o)}
+      ${specRow(ICON.time,'保质期',x.sh)}
+      ${specRow(ICON.code,'商品条码',x.bc)}
+    </div>
+    <div class="tips">
+      <div class="tips-h">📌 温馨提示</div>
+      <p>以上价格为 2027 年货节参考报价，实际成交价以最终确认为准；图片仅供参考，以实物包装为准。如需批量采购或索取完整报价单，请联系业务负责人。</p>
+    </div>
+    ${related.length?`<div class="related"><div class="rel-h">${brandMap[x.b].name} · 更多商品</div><div class="rel-grid">${relHTML}</div></div>`:''}
+    <div class="detail-bottom-space"></div>`;
+  document.getElementById('footPrice').innerHTML=money(x.p);
+  detailScroll.scrollTop=0;
+  detail.classList.add('open');
+  detailScroll.querySelectorAll('.rel-card').forEach(el=>{el.onclick=()=>openDetail(Number(el.dataset.j));});
+}
+function closeDetail(){detail.classList.remove('open');}
+document.getElementById('backBtn').onclick=closeDetail;
+document.getElementById('footBtn').onclick=closeDetail;
+
+/* 初始化 */
+document.getElementById('searchInput').addEventListener('input',renderGrid);
+renderSidebar();
+renderGrid();
+</script>
+</body>
+</html>
